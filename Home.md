@@ -105,7 +105,7 @@ Erreur calcul fahrenheit
 * J’ai noté quelques mutations qui auraient pu être évitées
 * Bonne gestion des cas d’erreur
 * Concaténation => template string
-* Bonne gestion du cas invite
+* Bonne gestion du clavier
 
 ### Calculatrice	19/20
 Très bien
